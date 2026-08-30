@@ -70,7 +70,7 @@ The lab is built on Virtualization using Windows Server 2022 and Windows 11.
 
 ## Technology Stack
 
-- Proxmox VE
+- Virtualizaton
 - Windows Server 2022
 - Windows 11
 - Active Directory Domain Services
