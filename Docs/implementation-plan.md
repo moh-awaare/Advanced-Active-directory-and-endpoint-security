@@ -3,7 +3,7 @@
 ## Phase 1 — Foundation
 - Deploy Windows Server 2022 and Windows 11 VMs.
 - Configure static IP addresses.
-- Configure the Proxmox virtual network.
+- Configure the virtual network.
 - Establish basic connectivity.
 
 ## Phase 2 — Active Directory
